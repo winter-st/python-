@@ -1,0 +1,11 @@
+shuyang_info={
+    "name_":'数羊',
+    "age":'19',
+    "sex":'male',
+    "id":'000000223',
+    "ft":['小猫','winter'],
+    "address":{
+        "city":'hubei',
+        "street":'kkk',
+    }
+}
